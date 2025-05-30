@@ -16,7 +16,7 @@ If you use CrowdInsight in your research, government work, or commercial product
 
 Example attribution:
 
-> "This project uses [CrowdInsight](https://github.com/yourusername/CrowdInsight) © Jan Seyhan, licensed under CC BY-ND 4.0."
+> "This project uses [CrowdInsight](https://github.com/yourusername/CrowdInsight) © Can Seyhan, licensed under CC BY-ND 4.0."
 
 ## Full License Text
 
